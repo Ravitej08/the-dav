@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Analytics</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="admin">
+    <div class="container">
+        <header class="app-header">
+            <div>
+                <p class="eyebrow">Admin Analytics</p>
+                <h1>College Event Performance</h1>
+            </div>
+            <div class="header-actions">
+                <div class="clock" id="clock"></div>
+                <button class="btn-secondary logout" type="button">Logout</button>
+            </div>
+        </header>
+
+        <main>
+            <section class="kpi-grid">
+                <div class="kpi-card">
+                    <div class="kpi-number" data-kpi="totalEvents">0</div>
+                    <div>Total Events</div>
+                </div>
+                <div class="kpi-card">
+                    <div class="kpi-number" data-kpi="totalParticipants">0</div>
+                    <div>Total Participants</div>
+                </div>
+                <div class="kpi-card">
+                    <div class="kpi-number" data-kpi="upcomingEvents">0</div>
+                    <div>Upcoming Events</div>
+                </div>
+                <div class="kpi-card">
+                    <div class="kpi-number" data-kpi="internalRatio">0%</div>
+                    <div>Internal Ratio</div>
+                </div>
+            </section>
+
+            <section class="chart-grid">
+                <div class="card">
+                    <h3>Events Per Department</h3>
+                    <canvas id="deptChart" width="520" height="320"></canvas>
+                </div>
+                <div class="card">
+                    <h3>Internal Vs External</h3>
+                    <canvas id="participantChart" width="520" height="320"></canvas>
+                </div>
+                <div class="card">
+                    <h3>Monthly Trends</h3>
+                    <canvas id="trendChart" width="520" height="320"></canvas>
+                </div>
+            </section>
+
+            <section class="card">
+                <h3>Leaderboard</h3>
+                <div class="table-container">
+                    <table id="leaderboard">
+                        <thead>
+                            <tr>
+                                <th>Rank</th>
+                                <th>Team</th>
+                                <th>Event</th>
+                                <th>Type</th>
+                                <th>Score</th>
+                                <th>Prize</th>
+                            </tr>
+                        </thead>
+                        <tbody></tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

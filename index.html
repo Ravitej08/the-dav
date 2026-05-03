@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Event Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="login">
+    <div class="container">
+        <header class="app-header">
+            <div>
+                <p class="eyebrow">College Events</p>
+                <h1>Event Intelligence Portal</h1>
+            </div>
+            <div class="clock" id="clock"></div>
+        </header>
+
+        <main class="login-main">
+            <section class="login-panel">
+                <div class="role-selector" aria-label="Select role">
+                    <button class="role-card active" type="button" data-role="student">
+                        <span class="role-icon">ST</span>
+                        <span>Student</span>
+                    </button>
+                    <button class="role-card" type="button" data-role="coordinator">
+                        <span class="role-icon">CO</span>
+                        <span>Coordinator</span>
+                    </button>
+                    <button class="role-card" type="button" data-role="admin">
+                        <span class="role-icon">AD</span>
+                        <span>Admin</span>
+                    </button>
+                </div>
+
+                <form class="login-form" id="loginForm">
+                    <label>
+                        Roll number
+                        <input type="text" id="rollNo" placeholder="Example: CU1234" autocomplete="username" required>
+                    </label>
+                    <label>
+                        Password
+                        <input type="password" id="password" placeholder="Use last 4 characters of roll number" autocomplete="current-password" required>
+                    </label>
+                    <button type="submit" id="loginBtn" class="btn-primary">Continue as Student</button>
+                    <p class="form-note">Demo login: any roll number, password must match the last 4 characters.</p>
+                </form>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

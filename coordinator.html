@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coordinator Workspace</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="coordinator">
+    <div class="container">
+        <header class="app-header">
+            <div>
+                <p class="eyebrow">Coordinator Workspace</p>
+                <h1>Create And Publish Events</h1>
+            </div>
+            <div class="header-actions">
+                <div class="clock" id="clock"></div>
+                <button class="btn-secondary logout" type="button">Logout</button>
+            </div>
+        </header>
+
+        <main>
+            <section class="card">
+                <h2>Create New Event</h2>
+                <form id="createEventForm">
+                    <div class="form-grid">
+                        <label>
+                            Event Name
+                            <input name="name" type="text" placeholder="CodeFest 2026" required>
+                        </label>
+                        <label>
+                            Department
+                            <input name="dept" type="text" placeholder="CSE" required>
+                        </label>
+                        <label>
+                            Date
+                            <input name="date" type="date" required>
+                        </label>
+                        <label>
+                            Time
+                            <input name="time" type="time" required>
+                        </label>
+                        <label>
+                            Venue
+                            <input name="venue" type="text" placeholder="Seminar Hall A" required>
+                        </label>
+                        <label>
+                            Category
+                            <select name="category" required>
+                                <option value="">Select category</option>
+                                <option>Technical</option>
+                                <option>Cultural</option>
+                                <option>Sports</option>
+                                <option>Management</option>
+                            </select>
+                        </label>
+                        <label>
+                            Mode
+                            <select name="mode" required>
+                                <option value="">Select mode</option>
+                                <option>Solo</option>
+                                <option>Team</option>
+                            </select>
+                        </label>
+                        <label>
+                            Max Team Size
+                            <input name="maxTeamSize" type="number" placeholder="1" min="1">
+                        </label>
+                    </div>
+                    <button type="submit" class="btn-primary full-width">Create & Publish</button>
+                    <p class="form-note" id="createEventMessage" role="status"></p>
+                </form>
+            </section>
+
+            <section class="card">
+                <h2>Published Events</h2>
+                <div class="published-list" id="publishedEvents"></div>
+            </section>
+
+            <section class="card-grid">
+                <div class="card">
+                    <h3>Participants</h3>
+                    <input type="file" accept=".csv,.xlsx" id="participantsFile">
+                    <button class="btn-primary upload-btn" type="button" data-upload="participantsFile">Upload</button>
+                    <p class="form-note">CSV/XLSX upload placeholder for participant import.</p>
+                </div>
+                <div class="card">
+                    <h3>Publish Results</h3>
+                    <input type="file" accept=".csv,.xlsx" id="resultsFile">
+                    <button class="btn-primary upload-btn" type="button" data-upload="resultsFile">Upload</button>
+                    <p class="form-note">CSV/XLSX upload placeholder for results import.</p>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
